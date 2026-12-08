@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <link rel="icon" href="web-icon/icon.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263B46">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles-en.css">
+    <link rel="stylesheet" href="pages.css">
+    <title>Product | M3D Studio</title>
+</head>
+<body>
+    <div id="preloader" aria-label="LOADING">
+        <div class="cube-wrapper">
+            <div class="cube-tilt">
+            <div class="cube-spin">
+                <span class="face front"></span>
+                <span class="face back"></span>
+                <span class="face left"></span>
+                <span class="face right"></span>
+                <span class="face top"></span>
+                <span class="face bottom"></span>
+            </div>
+            </div>
+        </div>
+        <span class="loader-text">LOADING...</span>
+    </div>
+<!-- =====2.(Navigation Bar)===== -->
+    <nav aria-label="Main navigation">
+        <a href="index-en.html" class="nav-logo">
+            <img src="1-nav/Logo.png" id="logo_img" alt="M3D Studio Logo">
+        </a>
+
+        <div class="nav-line"></div>
+
+        <div id="nav-menu">
+            <ul id="icons_list">
+                <li class="icons ">
+                    <a href="index-en.html">
+                        <img src="1-nav/home.png" alt="">
+                        <span>Home</span>
+                    </a>
+                </li>
+
+                <li class="icons icon-active">
+                    <a href="index-products-en.html" aria-current="page">
+                        <img src="1-nav/Products.png" alt="">
+                        <span>Products</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-custom3D-en.html">
+                        <img src="1-nav/Custom.png" alt="">
+                        <span>Custom 3D</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-about-en.html">
+                        <img src="1-nav/About.png" alt="">
+                        <span>About</span>
+                    </a>
+                </li>
+
+                <li id="calling">
+                    <img src="1-nav/call.png" alt="" id="calling_icon">
+
+                    <div id="calling_text">
+                        <span id="need_text">Need help? Call us</span>
+                        <a dir="ltr" href="tel:+213655840169" id="call_number">06 55 84 01 69</a>
+                    </div>
+
+                </li>
+            </ul>
+
+            <div class="nav-line"></div>
+                   
+
+            <ul id="lang_list">                
+                <!-- <li class="icons cart_icon">
+                    <a href="#" id="cart_btn" aria-label="Cart">
+                        <img src="1-nav/cart.png" alt="">
+                        <span class="mobile-only-text">السلة</span>
+                    </a>
+                </li> -->
+
+                <li>
+                    <div id="lang-selector">
+                        <a href="index-product-en.html" class="lang active" lang="en" hreflang="en" aria-current="true">EN</a>
+                        <a href="index-product-fr.html" class="lang" lang="fr" hreflang="fr">FR</a>
+                        <a href="index-product-ar.html" class="lang" lang="ar" hreflang="ar">عر</a>
+
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button id="menu-toggle" aria-label="Open menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    
+<!-- =====3.(Main)===== -->
+    <main class="pages void">
+
+        <div class="page-crumbs" role="navigation" aria-label="Page path">
+            <a class="page-crumb" href="index-products-en.html">Products</a>
+            <span class="page-crumb-sep">→</span>
+            <span class="page-crumb-current"></span>
+        </div>
+
+        <article class="page-product">
+
+            <img class="page-product-img" src="" alt="">
+
+            <div class="page-product-info">
+
+                <p class="page-product-category"></p>
+
+                <h1 class="page-product-title"></h1>
+
+                <p class="page-product-text"></p>
+
+                <p class="page-product-design" hidden>
+                    <b>Design:</b>
+                    <span class="page-product-design-name"></span>
+                </p>
+
+                <h2 class="page-product-subtitle">Specifications</h2>
+
+                <ul class="page-product-specs">
+                    <li class="page-product-spec">
+                        <b>Material:</b> PLA
+                    </li>
+                    <li class="page-product-spec">
+                        <b>Color:</b> Depending on availability or on request
+                    </li>
+
+                    <li class="page-product-spec ">
+                        <b>Availability:</b> 
+                        <span class="stock is_stock">Currently unavailable </span>
+                    </li>
+
+                    <li class="page-product-spec">
+                        <b>Status:</b> Coming soon
+                    </li>
+
+                </ul>
+
+                <button type="button" class="page-wish" data-id="">
+                    <span class="page-wish-label">Add to wishlist</span>
+                    <span class="page-wish-star" aria-hidden="true">★</span>
+                </button>
+                
+            </div>
+        </article>
+
+        <p class="page-product-missing" hidden>Product not found.</p>
+
+    </main>
+
+    <div class="page-zoom">
+        <button type="button" class="page-zoom-close" aria-label="Close">×</button>
+        <img class="page-zoom-img" src="" alt="">
+    </div>
+
+<!--=====4.(Footer)===== -->
+    <footer>
+        <div class="footer-container">
+            <a href="index-en.html" class="footer-logo-link">
+                <img src="6-footer/Logo.png" alt="M3D Studio Logo" id="footer-logo">
+            </a>
+
+            <ul class="footer-list">
+                <li><a href="index-en.html">Home</a></li>
+                <li><a href="index-products-en.html">Products</a></li>
+                <li><a href="index-custom3D-en.html">Custom 3D</a></li>
+                <li><a href="index-about-en.html">About</a></li>
+            </ul>
+
+            <div class="footer-contact">
+                <h3>Contact us</h3>
+                <ul class="footer-list">
+                    <li><a dir="ltr" href="mailto:m3d.studio.dz@gmail.com">m3d.studio.dz@gmail.com</a></li>
+                    <li><a dir="ltr" href="tel:+213655840169">+213 655 84 01 69</a></li>
+                    <li><a dir="ltr" href="tel:+213781434175">+213 781 43 41 75</a></li>
+
+                    <li>
+                        <div id="SM">
+                            <a href="https://www.instagram.com/m3d.studio.dz/" aria-label="Instagram" target="_blank">
+                                <img src="6-footer/insta.png" alt="Instagram" class="footer-icon">
+                            </a>
+
+                            <a href="https://wa.me/213781434175" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <img src="6-footer/what.png" alt="WhatsApp" class="footer-icon">
+                            </a>
+
+                            <a href="https://t.me/m3dstudio_dz" target="_blank" rel="noopener" aria-label="Telegram">
+                                <img src="6-footer/tele.png" alt="Telegram" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="Facebook" target="_blank">
+                                <img src="6-footer/Fb.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="TikTok">
+                                <img src="6-footer/tt.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="https://www.youtube.com/@M3DStudio-dz" aria-label="YouTube" target="_blank">
+                                <img src="6-footer/yt.png" alt="Youtube" class="footer-icon">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 <bdi>M3D Studio</bdi>. All rights reserved.</p>
+            <p>Designed by: <bdi>Mohamed ABDELILLAH</bdi></p>
+        </div>
+    </footer>
+    
+    <script src="js/NavMobile.js"></script>
+    <script src="js/Loading.js"></script>
+    <script src="js/ProductsData.js"></script>
+    <script src="js/Products.js"></script>
+    <script src="js/Wish.js"></script>
+</body>
+</html>

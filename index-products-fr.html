@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <link rel="icon" href="web-icon/icon.png">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <meta name="theme-color" content="#263B46">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles-en.css">
+    <link rel="stylesheet" href="pages.css">
+    
+    <title>Produits | M3D Studio</title>
+</head>
+
+<body>
+    <div id="preloader" aria-label="LOADING">
+        <div class="cube-wrapper">
+            <div class="cube-tilt">
+            <div class="cube-spin">
+                <span class="face front"></span>
+                <span class="face back"></span>
+                <span class="face left"></span>
+                <span class="face right"></span>
+                <span class="face top"></span>
+                <span class="face bottom"></span>
+            </div>
+            </div>
+        </div>
+        <span class="loader-text">LOADING...</span>
+    </div>
+<!-- =====1.(Navigation Bar)===== -->
+    <nav aria-label="Navigation principale">
+        <a href="index.html" class="nav-logo">
+            <img src="1-nav/Logo.png" id="logo_img" alt="M3D Studio Logo">
+        </a>
+
+        <div class="nav-line"></div>
+
+        <div id="nav-menu">
+            <ul id="icons_list">
+                <li class="icons ">
+                    <a href="index.html">
+                        <img src="1-nav/home.png" alt="">
+                        <span>Accueil</span>
+                    </a>
+                </li>
+
+                <li class="icons icon-active">
+                    <a href="index-products-fr.html" aria-current="page">
+                        <img src="1-nav/Products.png" alt="">
+                        <span>Produits</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-custom3D-fr.html">
+                        <img src="1-nav/Custom.png" alt="">
+                        <span>3D sur mesure</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-about-fr.html">
+                        <img src="1-nav/About.png" alt="">
+                        <span>À propos</span>
+                    </a>
+                </li>
+
+                
+                <li id="calling">
+                    <img src="1-nav/call.png" alt="" id="calling_icon">
+
+                    <div id="calling_text">
+                        <span id="need_text">Besoin d’aide ? Appelez-nous</span>
+                        <a dir="ltr" href="tel:+213655840169" id="call_number">06 55 84 01 69</a>
+                    </div>
+
+                </li>
+            </ul>
+
+            <div class="nav-line"></div>
+                   
+
+            <ul id="lang_list">                
+                <!-- <li class="icons cart_icon">
+                    <a href="#" id="cart_btn" aria-label="Cart">
+                        <img src="1-nav/cart.png" alt="">
+                        <span class="mobile-only-text">السلة</span>
+                    </a>
+                </li> -->
+
+                <li>
+                    <div id="lang-selector">
+                        <a href="index-products-en.html" class="lang" lang="en" hreflang="en">EN</a>
+                        <a href="index-products-fr.html" class="lang active" lang="fr" hreflang="fr" aria-current="true">FR</a>
+                        <a href="index-products-ar.html" class="lang" lang="ar" hreflang="ar">عر</a>
+
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+    
+<!-- =====2.(Main)===== -->
+    <main class="pages">
+
+        <section class="page-hero">
+            <h1>Produits</h1>
+            <p>Parcourez notre collection imprimée en 3D par catégorie.</p>
+        </section>
+
+        <div class="page-tabs" role="tablist">
+            <button type="button" class="page-tab page-tab-active" data-cat="all">Tous</button>
+            <button type="button" class="page-tab" data-cat="keychains">Porte-clés</button>
+            <button type="button" class="page-tab" data-cat="gaming">Gaming</button>
+            <button type="button" class="page-tab" data-cat="games">Jeux</button>
+            <button type="button" class="page-tab" data-cat="desk">Décoration de bureau</button>
+            <button type="button" class="page-tab" data-cat="home">Décoration d’intérieur</button>
+        </div>
+
+        <div class="page-cards">
+
+            <div class="page-card" data-cat="keychains">
+
+                <a class="page-card-link" href="index-product-fr.html?id=stresskeychain">
+                    <img class="page-card-img" src="5-main/2-New/stresskeychain.JPG" alt="Porte-clés anti-stress" loading="lazy">
+                </a>
+
+                <div class="page-card-body">
+
+                    <h3 class="page-card-title">Porte-clés</h3>
+                    <p class="page-card-text">Porte-clés imprimé en 3D qui aide à relâcher le stress.</p>
+                    <div class="page-card-actions">
+
+                        <a class="page-card-details" href="index-product-fr.html?id=stresskeychain">Plus de détails</a>
+
+                        <button type="button" class="page-wish" data-id="stresskeychain">
+                            <span class="page-wish-label">Ajouter aux souhaits</span>
+                            <span class="page-wish-star" aria-hidden="true">★</span>
+                        </button>
+
+                    </div>
+                </div> 
+
+            </div>
+
+            <div class="page-card" data-cat="home">
+
+                <a class="page-card-link" href="index-product-fr.html?id=vase">
+                    <img class="page-card-img" src="5-main/2-New/vase.png" alt="Vase" loading="lazy">
+                </a>
+
+                <div class="page-card-body">
+                    <h3 class="page-card-title">Vase</h3>
+                    <p class="page-card-text">Un élégant vase décoratif imprimé en 3D pour embellir votre maison.</p>
+
+                    <div class="page-card-actions">
+                        <a class="page-card-details" href="index-product-fr.html?id=vase">Plus de détails</a>
+
+                        <button type="button" class="page-wish" data-id="vase">
+                            <span class="page-wish-label">Ajouter aux souhaits</span>
+                            <span class="page-wish-star" aria-hidden="true">★</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="page-card" data-cat="desk">
+
+                <a class="page-card-link" href="index-product-fr.html?id=desk">
+                    <img class="page-card-img" src="5-main/2-New/Desk.png" alt="Organiseur de bureau" loading="lazy">
+                </a>
+
+                <div class="page-card-body">
+                    <h3 class="page-card-title">Organiseur de bureau</h3>
+                    <p class="page-card-text">Un organiseur élégant et moderne pour stylos et fournitures, pour ranger votre bureau.</p>
+
+                    <div class="page-card-actions">
+                        <a class="page-card-details" href="index-product-fr.html?id=desk">Plus de détails</a>
+
+                        <button type="button" class="page-wish" data-id="desk">
+                            <span class="page-wish-label">Ajouter aux souhaits</span>
+                            <span class="page-wish-star" aria-hidden="true">★</span>
+                        </button>
+
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="page-card" data-cat="desk">
+
+                <a class="page-card-link" href="index-product-fr.html?id=headphone">
+                    <img class="page-card-img" src="5-main/2-New/hps.jpg" alt="Support de casque" loading="lazy">
+                </a>
+
+                <div class="page-card-body">
+                    <h3 class="page-card-title">Support de casque</h3>
+                    <p class="page-card-text">Un support de casque élégant et solide qui garde votre bureau rangé et protège votre casque.</p>
+
+                    <div class="page-card-actions">
+                        <a class="page-card-details" href="index-product-fr.html?id=headphone">Plus de détails</a>
+                        <button type="button" class="page-wish" data-id="headphone">
+                            <span class="page-wish-label">Ajouter aux souhaits</span>
+                            <span class="page-wish-star" aria-hidden="true">★</span>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="page-card" data-cat="games">
+
+                <a class="page-card-link" href="index-product-fr.html?id=gearcube">
+                    <img class="page-card-img" src="5-main/2-New/streesbox.jpg" alt="Cube à engrenages" loading="lazy">
+                </a>
+
+                <div class="page-card-body">
+                    <h3 class="page-card-title">Cube à engrenages</h3>
+                    <p class="page-card-text">Un cube mécanique à engrenages, amusant pour relâcher le stress et ajouter une touche technique à votre bureau.</p>
+                    <div class="page-card-actions">
+                        <a class="page-card-details" href="index-product-fr.html?id=gearcube">Plus de détails</a>
+                        
+                        <button type="button" class="page-wish" data-id="gearcube">
+                            <span class="page-wish-label">Ajouter aux souhaits</span>
+                            <span class="page-wish-star" aria-hidden="true">★</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <p class="page-empty" hidden>Aucun produit dans cette catégorie pour le moment.</p>
+        </div>
+
+    </main>
+
+<!--=====3.(Footer)===== -->
+    <footer>
+        <div class="footer-container">
+            <a href="index.html" class="footer-logo-link">
+                <img src="6-footer/Logo.png" alt="M3D Studio Logo" id="footer-logo">
+            </a>
+
+            <ul class="footer-list">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index-products-fr.html">Produits</a></li>
+                <li><a href="index-custom3D-fr.html">3D sur mesure</a></li>
+                <li><a href="index-about-fr.html">À propos</a></li>
+            </ul>
+
+            <div class="footer-contact">
+                <h3>Contactez-nous</h3>
+                <ul class="footer-list">
+                    <li><a dir="ltr" href="mailto:m3d.studio.dz@gmail.com">m3d.studio.dz@gmail.com</a></li>
+                    <li><a dir="ltr" href="tel:+213655840169">+213 655 84 01 69</a></li>
+                    <li><a dir="ltr" href="tel:+213781434175">+213 781 43 41 75</a></li>
+                    <li>
+                        <div id="SM">
+                            <a href="https://www.instagram.com/m3d.studio.dz/" aria-label="Instagram" target="_blank">
+                                <img src="6-footer/insta.png" alt="Instagram" class="footer-icon">
+                            </a>
+
+                            <a href="https://wa.me/213781434175" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <img src="6-footer/what.png" alt="WhatsApp" class="footer-icon">
+                            </a>
+
+                            <a href="https://t.me/m3dstudio_dz" target="_blank" rel="noopener" aria-label="Telegram">
+                                <img src="6-footer/tele.png" alt="Telegram" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="Facebook" target="_blank">
+                                <img src="6-footer/Fb.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="TikTok" target="_blank">
+                                <img src="6-footer/tt.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="https://www.youtube.com/@M3DStudio-dz" aria-label="YouTube" target="_blank">
+                                <img src="6-footer/yt.png" alt="YouTube" class="footer-icon">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 <bdi>M3D Studio</bdi>. Tous droits réservés.</p>
+            <p>Conçu par : <bdi>Mohamed ABDELILLAH</bdi></p>
+        </div>
+    </footer>
+    
+    <script src="js/NavMobile.js"></script>
+    <script src="js/Loading.js"></script>
+    <script src="js/ProductsData.js"></script>
+    <script src="js/Products.js"></script>
+    <script src="js/Wish.js"></script>
+</body>
+</html>

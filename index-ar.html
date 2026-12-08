@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263B46">
+    <meta name="description" content="طباعة ثلاثية الأبعاد مخصصة وتصاميم فريدة ومنتجات إبداعية صُنعت خصيصًا لك في الجزائر.">
+
+    <link rel="icon" href="web-icon/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Cairo:wght@300;400;500;700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles-en.css">
+    <link rel="stylesheet" href="styles-ar.css">
+    <link rel="stylesheet" href="pages.css">
+
+    <title>M3D Studio |متجر لبيع منتجات ثلاثية الابعاد في الجزائر</title>
+</head>
+
+<body>
+    <div id="preloader" aria-label="جاري التحميل">
+        <div class="cube-wrapper">
+            <div class="cube-tilt">
+            <div class="cube-spin">
+                <span class="face front"></span>
+                <span class="face back"></span>
+                <span class="face left"></span>
+                <span class="face right"></span>
+                <span class="face top"></span>
+                <span class="face bottom"></span>
+            </div>
+            </div>
+        </div>
+        <span class="loader-text">جاري التحميل...</span>
+    </div>
+<!-- =====1.(Offers Bar)===== -->
+    <div id="Offers_Bar">
+        <span id="Offer_1">خصّص فكرتك ثلاثية الأبعاد من <a href="index-custom3D-ar.html">هنا</a></span>
+        <span id="Offer_2">اكتشف آخر منتجاتنا من <a href="index-products-ar.html">هنا</a></span>
+    </div>
+
+<!-- =====2.(Navigation Bar)===== -->
+    <nav aria-label="التنقل الرئيسي">
+        <a href="index-ar.html" class="nav-logo">
+            <img src="1-nav/Logo.png" id="logo_img" alt="M3D Studio Logo">
+        </a>
+
+        <div class="nav-line"></div>
+
+        <div id="nav-menu">
+            <ul id="icons_list">
+                <li class="icons icon-active">
+                    <a href="index-ar.html" aria-current="page">
+                        <img src="1-nav/home.png" alt="">
+                        <span>الرئيسية</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-products-ar.html">
+                        <img src="1-nav/Products.png" alt="">
+                        <span>المنتجات</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-custom3D-ar.html">
+                        <img src="1-nav/Custom.png" alt="">
+                        <span>تخصيص ثلاثي الأبعاد</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-about-ar.html">
+                        <img src="1-nav/About.png" alt="">
+                        <span>من نحن</span>
+                    </a>
+                </li>
+
+                <li id="calling">
+                    <img src="1-nav/call.png" alt="" id="calling_icon">
+
+                    <div id="calling_text">
+                        <span id="need_text">تحتاج مساعدة؟ اتصل بنا</span>
+                        <a dir="ltr" href="tel:+213655840169" id="call_number">06 55 84 01 69</a>
+                    </div>
+
+                </li>
+            </ul>
+
+            <div class="nav-line"></div>
+                   
+
+            <ul id="lang_list">                
+                <!-- <li class="icons cart_icon">
+                    <a href="#" id="cart_btn" aria-label="Cart">
+                        <img src="1-nav/cart.png" alt="">
+                        <span class="mobile-only-text">السلة</span>
+                    </a>
+                </li> -->
+
+                <li>
+                    <div id="lang-selector">
+                        <a href="index-en.html" class="lang" lang="en" hreflang="en">EN</a>
+                        <a href="index.html" class="lang" lang="fr" hreflang="fr">FR</a>
+                        <a href="index-ar.html" class="lang active" lang="ar" hreflang="ar" aria-current="true">عر</a>
+
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button id="menu-toggle" aria-label="فتح القائمة" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+<!--=====3.(Hero Carousel)===== -->
+    <header>
+        <button id="prevBtn" aria-label="السابق"></button>
+        <button id="nextBtn" aria-label="التالي"></button>
+
+        <div class="carousel_container">
+            <div class="carousel_dots" id="dotsContainer"></div>
+
+            <div class="carousel_slider">
+
+                <div class="slider" id="last-slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-custom3D-ar.html"><img src="2-header/custom.jpg" alt="تخصيص ثلاثي الأبعاد"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">تخصيص ثلاثي الأبعاد</span>
+                        <h2>حوّل خيالك إلى حقيقة!</h2>
+                        <p>
+                            أرسل لنا تصميمك أو رسمك أو صورتك، واختر اللون الذي تفضّله،
+                            <br> وسنطبع فكرتك الفريدة حسب طلبك بدقة عالية باستخدام مادة PLA الصديقة للبيئة.
+                        </p>
+                        <a class="btn_order" href="index-custom3D-ar.html">ابدأ الآن</a>
+                        <a class="btn_details" href="index-custom3D-ar.html">المزيد من التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-ar.html?id=desk"><img src="2-header/new1.png" alt="منظم مكتب"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">قريبًا</span>
+                        <h2>منظم مكتب عصري</h2>
+                        <p>
+                            منظم أدوات مكتبية بتصميم عصري فريد مطبوع ثلاثيًا،
+                             يساعد على ترتيب الأقلام والأدوات الصغيرة بأناقة،
+                            <br>
+                             يعطي مظهراً عصرياً ومرتباً على طاولة عملك أو دراستك                        
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">أضف إلى الأمنيات</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-ar.html?id=desk">المزيد من التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-ar.html?id=vase"><img src="2-header/new2.png" alt="مجموعة المزهريات"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">قريبًا</span>
+                        <h2>مجموعة المزهريات</h2>
+                        <p>
+                            مزهرية ديكور مطبوعة ثلاثيًا بتصميم أنيق وخطوط هندسية.
+                            <br> تحوّل أي ركن في منزلك إلى معرض فني، وتصلح لوضع الزهور المجففة أو لتقف وحدها كقطعة فنية عصرية.
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">أضف إلى الأمنيات</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-ar.html?id=vase">المزيد من التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-custom3D-ar.html"><img src="2-header/custom.jpg" alt="تخصيص ثلاثي الأبعاد"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">تخصيص ثلاثي الأبعاد</span>
+                        <h2>حوّل خيالك إلى حقيقة!</h2>
+                        <p>
+                            أرسل لنا تصميمك أو رسمك أو صورتك، واختر اللون الذي تفضّله،
+                            <br> وسنطبع فكرتك الفريدة حسب طلبك بدقة عالية باستخدام مادة PLA الصديقة للبيئة.
+                        </p>
+                        <a class="btn_order" href="index-custom3D-ar.html">ابدأ الآن</a>
+                        <a class="btn_details" href="index-custom3D-ar.html">المزيد من التفاصيل</a>
+                    </div>
+                </div>
+
+                <div class="slider" id="first-slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-ar.html?id=desk"><img src="2-header/new1.png" alt="منظم مكتب"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">قريبًا</span>
+                        <h2>منظم مكتب عصري</h2>
+                        <p>
+                            منظم أدوات مكتبية بتصميم عصري فريد مطبوع ثلاثيًا،
+                             يساعد على ترتيب الأقلام والأدوات الصغيرة بأناقة،
+                            <br>
+                             يعطي مظهراً عصرياً ومرتباً على طاولة عملك أو دراستك                        
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">أضف إلى الأمنيات</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-ar.html?id=desk">المزيد من التفاصيل</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+<!--=====4.(Features Bar)===== -->
+    <ul class="features-list">
+        <li class="features">
+            <img src="4-features/fast.png" alt="سريع">
+            <p>توصيل سريع</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/contect.png" alt="الدعم">
+            <p>دعم العملاء</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/war.png" alt="الجودة">
+            <p>دقة وجودة</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/cash.png" alt="نقدًا">
+            <p>الدفع عند الاستلام</p>
+        </li>
+    </ul>
+
+<!--=====5.(Main Content)===== -->
+    <main>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>جميع الفئات</h2>
+                <a href="index-products-ar.html">← زيارة المتجر</a>
+            </div>
+
+            <div class="Categories_container">
+                <a href="index-products-ar.html?cat=keychains" class="Categorie Categorie1">
+                    <span class="Categorie_text">علّاقات المفاتيح</span>
+                </a>
+
+                <a href="index-products-ar.html?cat=videogames" class="Categorie Categorie2">
+                    <span class="Categorie_text">ألعاب الفيديو</span>
+                </a>
+
+                <a href="index-products-ar.html?cat=games" class="Categorie Categorie3">
+                    <span class="Categorie_text">ألعاب</span>
+                </a>
+
+                <a href="index-products-ar.html?cat=desk" class="Categorie Categorie4">
+                    <span class="Categorie_text">ديكور المكتب</span>
+                </a>
+
+                <a href="index-products-ar.html?cat=home" class="Categorie Categorie5">
+                    <span class="Categorie_text">ديكور المنزل</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>قريبًا</h2>
+                <a href="index-products-ar.html">← تصفّح الآن</a>
+            </div>
+
+            <div class="cards">
+                <!-- بطاقة 1 -->
+                <div class="card">
+                    <a href="index-product-ar.html?id=stresskeychain">
+                        <img class="card-img" src="5-main/2-New/stresskeychain.JPG" alt="علّاقة مفاتيح مضادة للتوتر">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">علّاقة مفاتيح</h3>
+                        <p class="card-text">علّاقة مفاتيح مطبوعة ثلاثيًا تساعد على تخفيف التوتر.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price"></span> -->
+                            <a class="btn_price" href="index-product-ar.html?id=stresskeychain">المزيد من التفاصيل</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">أضف إلى الأمنيات</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 2 -->
+                <div class="card">
+                    <a href="index-product-ar.html?id=vase">
+                        <img class="card-img" src="5-main/2-New/vase.png" alt="مزهرية">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">مزهرية</h3>
+                        <p class="card-text">مزهرية ديكور أنيقة مطبوعة ثلاثيًا لتزيين منزلك.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-ar.html?id=vase">المزيد من التفاصيل</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">أضف إلى الأمنيات</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 3 -->
+                <div class="card">
+                    <a href="index-product-ar.html?id=desk">
+                        <img class="card-img" src="5-main/2-New/Desk.png" alt="منظم مكتب">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">منظم مكتب</h3>
+                        <p class="card-text">منظم أقلام وأدوات مكتبية بتصميم عصري أنيق لترتيب مكتبك.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-ar.html?id=desk">المزيد من التفاصيل</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">أضف إلى الأمنيات</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 4 -->
+                <div class="card">
+                    <a href="index-product-ar.html?id=headphone">
+                        <img class="card-img" src="5-main/2-New/hps.jpg" alt="حامل سماعات">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">حامل سماعات</h3>
+                        <p class="card-text">حامل سماعات أنيق ومتين يحافظ على ترتيب مكتبك وحماية سماعتك.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-ar.html?id=headphone">المزيد من التفاصيل</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">أضف إلى الأمنيات</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 5 -->
+                <div class="card">
+                    <a href="index-product-ar.html?id=gearcube">
+                        <img class="card-img" src="5-main/2-New/streesbox.jpg" alt="مكعب تروس">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">مكعب تروس</h3>
+                        <p class="card-text">مكعب تروس ميكانيكي ممتع لتخفيف التوتر وإضافة لمسة تقنية لمكتبك.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-ar.html?id=gearcube">المزيد من التفاصيل</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">أضف إلى الأمنيات</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>تخصيص ثلاثي الأبعاد</h2>
+                <a href="index-custom3D-ar.html">← جرّب الآن</a>
+            </div>
+
+            <h3 class="section-title">كيف يعمل؟</h3>
+
+            <div class="steps">
+                <!-- الخطوة 1 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">01</span>
+                            <img src="5-main/4-custom3d/send.png" alt="إرسال" class="body-img">
+                        </div>
+                        <h4 class="body-title"><a href="index-custom3D-ar.html">أرسل</a> فكرتك</h4>
+                        <p class="body-text">شاركنا تصميمك أو رسمك أو صورتك مع المقاس واللون المطلوبين (PLA فقط).</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 2 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">02</span>
+                            <img src="5-main/4-custom3d/reveiw.png" alt="مراجعة" class="body-img">
+                        </div>
+                        <h4 class="body-title">المراجعة</h4>
+                        <p class="body-text">نراجع طلبك في أسرع وقت.</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 3 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">03</span>
+                            <img src="5-main/4-custom3d/price.png" alt="السعر" class="body-img">
+                        </div>
+                        <h4 class="body-title">احصل على عرض السعر</h4>
+                        <p class="body-text">سنرسل لك السعر ومدة التوصيل.</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 4 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">04</span>
+                            <img src="5-main/4-custom3d/print.png" alt="طباعة" class="body-img">
+                        </div>
+                        <h4 class="body-title">نطبعه لك</h4>
+                        <p class="body-text">يُطبع منتجك بدقة ويُفحص للتأكد من جودته (PLA فقط).</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 5 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">05</span>
+                            <img src="5-main/4-custom3d/fast.png" alt="توصيل" class="body-img">
+                        </div>
+                        <h4 class="body-title">توصيل سريع</h4>
+                        <p class="body-text">استلم طلبك في منزلك وادفع عند الاستلام.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="index-custom3D-ar.html" class="step-btn">ابدأ معنا الآن</a>
+        </section>
+
+    </main>
+
+<!--=====6.(Footer)===== -->
+    <footer>
+        <div class="footer-container">
+            <a href="index-ar.html" class="footer-logo-link">
+                <img src="6-footer/Logo.png" alt="M3D Studio Logo" id="footer-logo">
+            </a>
+
+            <ul class="footer-list">
+                <li><a href="index-ar.html">الرئيسية</a></li>
+                <li><a href="index-products-ar.html">المنتجات</a></li>
+                <li><a href="index-custom3D-ar.html">تخصيص ثلاثي الأبعاد</a></li>
+                <li><a href="index-about-ar.html">من نحن</a></li>
+            </ul>
+
+            <div class="footer-contact">
+                <h3>اتصل بنا</h3>
+                <ul class="footer-list">
+                    <li><a dir="ltr" href="mailto:m3d.studio.dz@gmail.com">m3d.studio.dz@gmail.com</a></li>
+                    <li><a dir="ltr" href="tel:+213655840169">+213 655 84 01 69</a></li>
+                    <li><a dir="ltr" href="tel:+213781434175">+213 781 43 41 75</a></li>
+                    <li>
+                        <div id="SM">
+                            <a href="https://www.instagram.com/m3d.studio.dz/" aria-label="Instagram" target="_blank">
+                                <img src="6-footer/insta.png" alt="Instagram" class="footer-icon">
+                            </a>
+
+                            <a href="https://wa.me/213781434175" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <img src="6-footer/what.png" alt="WhatsApp" class="footer-icon">
+                            </a>
+
+                            <a href="https://t.me/m3dstudio_dz" target="_blank" rel="noopener" aria-label="Telegram">
+                                <img src="6-footer/tele.png" alt="Telegram" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="Facebook" target="_blank">
+                                <img src="6-footer/Fb.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="TikTok" target="_blank">
+                                <img src="6-footer/tt.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="https://www.youtube.com/@M3DStudio-dz" aria-label="YouTube" target="_blank">
+                                <img src="6-footer/yt.png" alt="YouTube" class="footer-icon">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 <bdi>M3D Studio</bdi>. جميع الحقوق محفوظة.</p>
+            <p>تصميم: <bdi>Mohamed ABDELILLAH</bdi></p>
+        </div>
+    </footer>
+
+    <script src="js/NavMobile.js"></script>
+    <script src="js/Loading.js"></script>
+    <script src="js/HeaderSlider.js"></script>
+    <script src="js/ProductsData.js"></script>
+    <script src="js/Wish.js"></script>
+</body>
+</html>

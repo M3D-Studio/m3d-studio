@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263B46">
+    <meta name="description" content="Impression 3D sur mesure, designs uniques et produits créatifs conçus pour vous en Algérie.">
+
+    <link rel="icon" href="web-icon/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Firjar:wght@100..800&family=Cairo:wght@300;400;500;700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles-en.css">
+    <link rel="stylesheet" href="pages.css">
+
+    <title>M3D Studio | Boutique M3D de produits 3D en Algérie</title>
+</head>
+
+<body>
+    <div id="preloader" aria-label="LOADING">
+        <div class="cube-wrapper">
+            <div class="cube-tilt">
+            <div class="cube-spin">
+                <span class="face front"></span>
+                <span class="face back"></span>
+                <span class="face left"></span>
+                <span class="face right"></span>
+                <span class="face top"></span>
+                <span class="face bottom"></span>
+            </div>
+            </div>
+        </div>
+        <span class="loader-text">LOADING...</span>
+    </div>
+<!-- =====1.(Offers Bar)===== -->
+    <div id="Offers_Bar">
+        <span id="Offer_1">Personnalisez votre idée 3D depuis <a href="index-custom3D-fr.html">ici</a></span>
+        <span id="Offer_2">Découvrez nos derniers produits depuis <a href="index-products-fr.html">ici</a></span>
+    </div>
+
+<!-- =====2.(Navigation Bar)===== -->
+    <nav aria-label="Navigation principale">
+        <a href="index.html" class="nav-logo">
+            <img src="1-nav/Logo.png" id="logo_img" alt="M3D Studio Logo">
+        </a>
+
+        <div class="nav-line"></div>
+
+        <div id="nav-menu">
+            <ul id="icons_list">
+                <li class="icons icon-active">
+                    <a href="index.html" aria-current="page">
+                        <img src="1-nav/home.png" alt="">
+                        <span>Accueil</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-products-fr.html">
+                        <img src="1-nav/Products.png" alt="">
+                        <span>Produits</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-custom3D-fr.html">
+                        <img src="1-nav/Custom.png" alt="">
+                        <span>3D sur mesure</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-about-fr.html">
+                        <img src="1-nav/About.png" alt="">
+                        <span>À propos</span>
+                    </a>
+                </li>
+
+                <li id="calling">
+                    <img src="1-nav/call.png" alt="" id="calling_icon">
+
+                    <div id="calling_text">
+                        <span id="need_text">Besoin d’aide ? Appelez-nous</span>
+                        <a dir="ltr" href="tel:+213655840169" id="call_number">06 55 84 01 69</a>
+                    </div>
+
+                </li>
+            </ul>
+
+            <div class="nav-line"></div>
+                   
+
+            <ul id="lang_list">                
+                <!-- <li class="icons cart_icon">
+                    <a href="#" id="cart_btn" aria-label="Cart">
+                        <img src="1-nav/cart.png" alt="">
+                        <span class="mobile-only-text">السلة</span>
+                    </a>
+                </li> -->
+
+                <li>
+                    <div id="lang-selector">
+                        <a href="index-en.html" class="lang" lang="en" hreflang="en">EN</a>
+                        <a href="index.html" class="lang active" lang="fr" hreflang="fr" aria-current="true">FR</a>
+                        <a href="index-ar.html" class="lang" lang="ar" hreflang="ar">عر</a>
+
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+<!--=====3.(Hero Carousel)===== -->
+    <header>
+        <button id="prevBtn" aria-label="Précédent"></button>
+        <button id="nextBtn" aria-label="Suivant"></button>
+
+        <div class="carousel_container">
+            <div class="carousel_dots" id="dotsContainer"></div>
+
+            <div class="carousel_slider">
+
+                <div class="slider" id="last-slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-custom3D-fr.html"><img src="2-header/custom.jpg" alt="3D sur mesure"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">3D sur mesure</span>
+                        <h2>Transformez votre imagination en réalité !</h2>
+                        <p>
+                            Envoyez-nous votre design, croquis ou photo, choisissez votre couleur préférée,
+                            <br> et nous imprimerons votre idée unique sur commande, avec une grande précision, en PLA écologique.
+                        </p>
+                        <a class="btn_order" href="index-custom3D-fr.html">Commencer</a>
+                        <a class="btn_details" href="index-custom3D-fr.html">Plus de détails</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-fr.html?id=desk"><img src="2-header/new1.png" alt="Organiseur de bureau"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">Bientôt</span>
+                        <h2>Organiseur de bureau moderne</h2>
+                        <p>
+                            Un organiseur de bureau moderne et unique, imprimé en 3D, qui range élégamment stylos et petits outils,
+                            <br>
+                             et donne un aspect moderne et ordonné à votre bureau de travail ou d’étude.                        
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">Ajouter aux souhaits</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-fr.html?id=desk">Plus de détails</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-fr.html?id=vase"><img src="2-header/new2.png" alt="Collection de vases"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">Bientôt</span>
+                        <h2>Collection de vases</h2>
+                        <p>
+                            Un vase décoratif imprimé en 3D, au design élégant et aux lignes géométriques.
+                            <br> Il transforme n’importe quel coin de votre maison en galerie d’art, idéal pour des fleurs séchées ou comme œuvre d’art moderne à lui seul.
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">Ajouter aux souhaits</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-fr.html?id=vase">Plus de détails</a>
+                    </div>
+                </div>
+
+                <div class="slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-custom3D-fr.html"><img src="2-header/custom.jpg" alt="3D sur mesure"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">3D sur mesure</span>
+                        <h2>Transformez votre imagination en réalité !</h2>
+                        <p>
+                            Envoyez-nous votre design, croquis ou photo, choisissez votre couleur préférée,
+                            <br> et nous imprimerons votre idée unique sur commande, avec une grande précision, en PLA écologique.
+                        </p>
+                        <a class="btn_order" href="index-custom3D-fr.html">Commencer</a>
+                        <a class="btn_details" href="index-custom3D-fr.html">Plus de détails</a>
+                    </div>
+                </div>
+
+                <div class="slider" id="first-slider">
+                    <div class="slider-bg"></div>
+                    <a href="index-product-fr.html?id=desk"><img src="2-header/new1.png" alt="Organiseur de bureau"></a>
+
+                    <div class="slider-text">
+                        <span class="tag">Bientôt</span>
+                        <h2>Organiseur de bureau moderne</h2>
+                        <p>
+                            Un organiseur de bureau moderne et unique, imprimé en 3D, qui range élégamment stylos et petits outils,
+                            <br>
+                             et donne un aspect moderne et ordonné à votre bureau de travail ou d’étude.                        
+                        </p>
+                        <!-- <span class="slider_price">3,500 دج</span> -->
+                        <button type="button" class="wish">
+                            <span class="wish-label">Ajouter aux souhaits</span>
+                            <span class="wish-star" aria-hidden="true">★</span>
+                        </button>
+                        <!-- <a class="btn_order" href="#">اطلبه الآن</a> -->
+                        <a class="btn_details" href="index-product-fr.html?id=desk">Plus de détails</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+<!--=====4.(Features Bar)===== -->
+    <ul class="features-list">
+        <li class="features">
+            <img src="4-features/fast.png" alt="Rapide">
+            <p>Livraison rapide</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/contect.png" alt="Support">
+            <p>Support client</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/war.png" alt="Qualité">
+            <p>Précision et qualité</p>
+        </li>
+
+        <li class="features-line" aria-hidden="true"></li>
+
+        <li class="features">
+            <img src="4-features/cash.png" alt="Espèces">
+            <p>Paiement à la livraison</p>
+        </li>
+    </ul>
+
+<!--=====5.(Main Content)===== -->
+    <main>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>Les catégories</h2>
+                <a href="index-products-fr.html">→ Voir la boutique</a>
+            </div>
+
+            <div class="Categories_container">
+                <a href="index-products-fr.html?cat=keychains" class="Categorie Categorie1">
+                    <span class="Categorie_text">Porte-clés</span>
+                </a>
+
+                <a href="index-products-fr.html?cat=" class="Categorie Categorie2">
+                    <span class="Categorie_text">Jeux vidéo</span>
+                </a>
+
+                <a href="index-products-fr.html?cat=games" class="Categorie Categorie3">
+                    <span class="Categorie_text">Jeux</span>
+                </a>
+
+                <a href="index-products-fr.html?cat=desk" class="Categorie Categorie4">
+                    <span class="Categorie_text">Décoration de bureau</span>
+                </a>
+
+                <a href="index-products-fr.html?cat=home" class="Categorie Categorie5">
+                    <span class="Categorie_text">Décoration d’intérieur</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>Bientôt</h2>
+                <a href="index-products-fr.html">→ Parcourir</a>
+            </div>
+
+            <div class="cards">
+                <!-- بطاقة 1 -->
+                <div class="card">
+                    <a href="index-product-fr.html?id=stresskeychain">
+                        <img class="card-img" src="5-main/2-New/stresskeychain.JPG" alt="Porte-clés anti-stress">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Porte-clés</h3>
+                        <p class="card-text">Porte-clés imprimé en 3D qui aide à relâcher le stress.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price"></span> -->
+                            <a class="btn_price" href="index-product-fr.html?id=stresskeychain">Plus de détails</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">Ajouter aux souhaits</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 2 -->
+                <div class="card">
+                    <a href="index-product-fr.html?id=vase">
+                        <img class="card-img" src="5-main/2-New/vase.png" alt="Vase">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Vase</h3>
+                        <p class="card-text">Un élégant vase décoratif imprimé en 3D pour embellir votre maison.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-fr.html?id=vase">Plus de détails</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">Ajouter aux souhaits</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 3 -->
+                <div class="card">
+                    <a href="index-product-fr.html?id=desk">
+                        <img class="card-img" src="5-main/2-New/Desk.png" alt="Organiseur de bureau">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Organiseur de bureau</h3>
+                        <p class="card-text">Un organiseur élégant et moderne pour stylos et fournitures, pour ranger votre bureau.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-fr.html?id=desk">Plus de détails</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">Ajouter aux souhaits</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 4 -->
+                <div class="card">
+                    <a href="index-product-fr.html?id=headphone">
+                        <img class="card-img" src="5-main/2-New/hps.jpg" alt="Support de casque">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Support de casque</h3>
+                        <p class="card-text">Un support de casque élégant et solide qui garde votre bureau rangé et protège votre casque.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-fr.html?id=headphone">Plus de détails</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">Ajouter aux souhaits</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- بطاقة 5 -->
+                <div class="card">
+                    <a href="index-product-fr.html?id=gearcube">
+                        <img class="card-img" src="5-main/2-New/streesbox.jpg" alt="Cube à engrenages">
+                    </a>
+
+                    <div class="card-body">
+                        <h3 class="card-title">Cube à engrenages</h3>
+                        <p class="card-text">Un cube mécanique à engrenages, amusant pour relâcher le stress et ajouter une touche technique à votre bureau.</p>
+
+                        <div class="card-price">
+                            <!-- <span class="price">2,500 دج</span> -->
+                            <a class="btn_price" href="index-product-fr.html?id=gearcube">Plus de détails</a>
+                            <button type="button" class="wish">
+                                <span class="wish-label">Ajouter aux souhaits</span>
+                                <span class="wish-star" aria-hidden="true">★</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="sections">
+            <div class="sections-text">
+                <h2>3D sur mesure</h2>
+                <a href="index-custom3D-fr.html">→ Essayer maintenant</a>
+            </div>
+
+            <h3 class="section-title">Comment ça marche ?</h3>
+
+            <div class="steps">
+                <!-- الخطوة 1 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">01</span>
+                            <img src="5-main/4-custom3d/send.png" alt="Envoi" class="body-img">
+                        </div>
+                        <h4 class="body-title"><a href="index-custom3D-fr.html">Envoyez</a> votre idée</h4>
+                        <p class="body-text">Partagez votre design, croquis ou photo avec la taille et la couleur souhaitées (PLA uniquement).</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 2 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">02</span>
+                            <img src="5-main/4-custom3d/reveiw.png" alt="Examen" class="body-img">
+                        </div>
+                        <h4 class="body-title">Examen</h4>
+                        <p class="body-text">Nous examinons votre demande dans les plus brefs délais.</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 3 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">03</span>
+                            <img src="5-main/4-custom3d/price.png" alt="Prix" class="body-img">
+                        </div>
+                        <h4 class="body-title">Recevez votre devis</h4>
+                        <p class="body-text">Nous vous enverrons le prix et le délai de livraison.</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 4 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">04</span>
+                            <img src="5-main/4-custom3d/print.png" alt="Impression" class="body-img">
+                        </div>
+                        <h4 class="body-title">Nous l’imprimons pour vous</h4>
+                        <p class="body-text">Votre produit est imprimé avec précision et contrôlé (PLA uniquement).</p>
+                    </div>
+                </div>
+
+                <!-- الخطوة 5 -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num">05</span>
+                            <img src="5-main/4-custom3d/fast.png" alt="Livraison" class="body-img">
+                        </div>
+                        <h4 class="body-title">Livraison rapide</h4>
+                        <p class="body-text">Recevez votre commande chez vous et payez à la livraison.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="index-custom3D-fr.html" class="step-btn">Commencez avec nous</a>
+        </section>
+
+    </main>
+
+<!--=====6.(Footer)===== -->
+    <footer>
+        <div class="footer-container">
+            <a href="index.html" class="footer-logo-link">
+                <img src="6-footer/Logo.png" alt="M3D Studio Logo" id="footer-logo">
+            </a>
+
+            <ul class="footer-list">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index-products-fr.html">Produits</a></li>
+                <li><a href="index-custom3D-fr.html">3D sur mesure</a></li>
+                <li><a href="index-about-fr.html">À propos</a></li>
+            </ul>
+
+            <div class="footer-contact">
+                <h3>Contactez-nous</h3>
+                <ul class="footer-list">
+                    <li><a dir="ltr" href="mailto:m3d.studio.dz@gmail.com">m3d.studio.dz@gmail.com</a></li>
+                    <li><a dir="ltr" href="tel:+213655840169">+213 655 84 01 69</a></li>
+                    <li><a dir="ltr" href="tel:+213781434175">+213 781 43 41 75</a></li>
+                    <li>
+                        <div id="SM">
+                            <a href="https://www.instagram.com/m3d.studio.dz/" aria-label="Instagram" target="_blank">
+                                <img src="6-footer/insta.png" alt="Instagram" class="footer-icon">
+                            </a>
+
+                            <a href="https://wa.me/213781434175" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <img src="6-footer/what.png" alt="WhatsApp" class="footer-icon">
+                            </a>
+
+                            <a href="https://t.me/m3dstudio_dz" target="_blank" rel="noopener" aria-label="Telegram">
+                                <img src="6-footer/tele.png" alt="Telegram" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="Facebook" target="_blank">
+                                <img src="6-footer/Fb.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="TikTok" target="_blank">
+                                <img src="6-footer/tt.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="https://www.youtube.com/@M3DStudio-dz" aria-label="YouTube" target="_blank">
+                                <img src="6-footer/yt.png" alt="YouTube" class="footer-icon">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 <bdi>M3D Studio</bdi>. Tous droits réservés.</p>
+            <p>Conçu par : <bdi>Mohamed ABDELILLAH</bdi></p>
+        </div>
+    </footer>
+
+    <script src="js/NavMobile.js"></script>
+    <script src="js/Loading.js"></script>
+    <script src="js/HeaderSlider.js"></script>
+    <script src="js/ProductsData.js"></script>
+    <script src="js/Wish.js"></script>
+</body>
+</html>

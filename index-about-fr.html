@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#263B46">
+
+    <link rel="icon" href="web-icon/icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;700&family=Ubuntu:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles-en.css">
+    <link rel="stylesheet" href="pages.css">
+
+    <title>À propos | M3D Studio</title>
+</head>
+
+<body>
+    <div id="preloader" aria-label="LOADING">
+        <div class="cube-wrapper">
+            <div class="cube-tilt">
+            <div class="cube-spin">
+                <span class="face front"></span>
+                <span class="face back"></span>
+                <span class="face left"></span>
+                <span class="face right"></span>
+                <span class="face top"></span>
+                <span class="face bottom"></span>
+            </div>
+            </div>
+        </div>
+        <span class="loader-text">LOADING...</span>
+    </div>
+<!--=====1.(Navigation Bar)===== -->
+    <nav aria-label="Navigation principale">
+        <a href="index.html" class="nav-logo">
+            <img src="1-nav/Logo.png" id="logo_img" alt="M3D Studio Logo">
+        </a>
+
+        <div class="nav-line"></div>
+
+        <div id="nav-menu">
+            <ul id="icons_list">
+                <li class="icons">
+                    <a href="index.html">
+                        <img src="1-nav/home.png" alt="">
+                        <span>Accueil</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-products-fr.html">
+                        <img src="1-nav/Products.png" alt="">
+                        <span>Produits</span>
+                    </a>
+                </li>
+
+                <li class="icons">
+                    <a href="index-custom3D-fr.html">
+                        <img src="1-nav/Custom.png" alt="">
+                        <span>3D sur mesure</span>
+                    </a>
+                </li>
+
+                <li class="icons icon-active">
+                    <a href="index-about-fr.html" aria-current="page">
+                        <img src="1-nav/About.png" alt="">
+                        <span>À propos</span>
+                    </a>
+                </li>
+
+                <li id="calling">
+                    <img src="1-nav/call.png" alt="" id="calling_icon">
+
+                    <div id="calling_text">
+                        <span id="need_text">Besoin d’aide ? Appelez-nous</span>
+                        <a dir="ltr" href="tel:+213655840169" id="call_number">06 55 84 01 69</a>
+                    </div>
+
+                </li>
+                
+            </ul>
+
+            <div class="nav-line"></div>
+                   
+
+            <ul id="lang_list">                
+                <!-- <li class="icons cart_icon">
+                    <a href="#" id="cart_btn" aria-label="Cart">
+                        <img src="1-nav/cart.png" alt="">
+                        <span class="mobile-only-text">السلة</span>
+                    </a>
+                </li> -->
+
+                
+
+                <li>
+                    <div id="lang-selector">
+                        <a href="index-about-en.html" class="lang" lang="en" hreflang="en">EN</a>
+                        <a href="index-about-fr.html" class="lang active" lang="fr" hreflang="fr" aria-current="true">FR</a>
+                        <a href="index-about-ar.html" class="lang" lang="ar" hreflang="ar">عر</a>
+
+                    </div>
+                </li>
+            </ul>
+        </div>
+
+        <button id="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
+
+<!--=====2.(Main Content)===== -->
+    <main class="pages">
+
+        <section class="page-hero">
+            <h1>À propos de  <bdi>M3D Studio</bdi></h1>
+        </section>
+
+        <section class="page-block">
+            <h2>Notre histoire</h2>
+            <p>
+                 <bdi>M3D Studio</bdi>  a débuté en fabriquant des produits créatifs, utiles et uniques avec une imprimante  <bdi>Anycubic Kobra 2 Pro</bdi>. Aujourd’hui, nous concevons et imprimons des accessoires de gaming, de la décoration pour la maison et le bureau, des modèles jouables, des porte-clés personnalisés et bien plus encore.
+            </p>
+        </section>
+
+        <section class="page-block">
+            <h2>Nos valeurs</h2>
+            <div class="page-grid">
+                <div class="page-box">
+                    <h3>Précision</h3>
+                    <p>Chaque couche est imprimée et contrôlée pour garantir la qualité.</p>
+                </div>
+
+                <div class="page-box">
+                    <h3>Créativité</h3>
+                    <p>Des designs uniques que vous ne trouverez nulle part ailleurs.</p>
+                </div>
+
+                <div class="page-box">
+                    <h3>Fait pour vous</h3>
+                    <p>Votre idée, votre taille, votre couleur.</p>
+                </div>
+
+                <div class="page-box">
+                    <h3>Service local</h3>
+                    <p>Livraison rapide et paiement à la livraison partout en Algérie.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-block">
+            <h2>Notre objectif</h2>
+            <div class="page-grid">
+                <div class="page-box">
+                    <h3>La meilleure boutique de produits 3D en Algérie</h3>
+                </div>
+
+                <div class="page-box">
+                    <h3>Rappeler à nos visiteurs les causes de la Palestine, du Soudan et du Turkestan oriental</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-block">
+            <div class="page-grid">
+                <div class="page-box">
+                    <span class="page-num">PLA</span>
+                    <p>Matériau écologique</p>
+                </div>
+
+                <div class="page-box">
+                    <span class="page-num">69</span>
+                    <p>Livraison prévue dans toutes les wilayas</p>
+                </div>
+
+                <div class="page-box">
+                    <span class="page-num">100%</span>
+                    <p>Fabriqué sur commande</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-block" style="text-align: center;">
+            <a class="page-btn" href="index-custom3D-fr.html">Lancez votre projet sur mesure</a>
+        </section>
+
+        <section class="page-hero">
+            <h2>N'oublions pas</h2>
+            <h3 class="section-title">Des histoires à ne pas oublier</h3>
+
+            <div class="steps country-steps">
+                <!-- السودان -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num body-country">Soudan</span>
+                            <img src="5-main/5-genocide/su.png" alt="Soudan" class="country-img">
+                        </div>
+                        <h4 class="body-title">Guerre, faim et déplacements</h4>
+                        <p class="body-text">
+                            Radio Dabanga rapporte un avertissement mené par le Royaume-Uni : le risque de famine augmente au Soudan, 19,5 millions de personnes faisant face à une faim aiguë ; le conflit est le principal moteur de la crise après avoir déplacé des millions de personnes.
+                        </p>
+                        <a class="body-link" href="https://www.dabangasudan.org/en/all-news/article/uk-led-warning-famine-risk-is-rising-in-sudan-as-19-5-million-face-acute-hunger" target="_blank">
+                            Source : Radio Dabanga
+                        </a>
+                    </div>
+                </div>
+
+                <!-- فلسطين -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num body-country">Palestine</span>
+                            <img src="5-main/5-genocide/PA.png" alt="Palestine" class="country-img">
+                        </div>
+                        <h4 class="body-title">Gaza</h4>
+                        <p class="body-text">
+                            L’agence de presse palestinienne (WAFA) rapporte que 53 pays et organisations ont appelé à laisser entrer sans entrave l’aide humanitaire à Gaza, avertissant qu’un grand nombre de Palestiniens restent sans abri suffisant à l’approche de l’hiver.
+                        </p>
+                        <a class="body-link" href="https://english.wafa.ps/Pages/Details/176882" target="_blank">
+                            Source : Agence de presse palestinienne (WAFA)
+                        </a>
+                    </div>
+                </div>
+
+                <!-- تركستان الشرقية -->
+                <div class="step">
+                    <div class="step-body">
+                        <div class="body">
+                            <span class="body-num body-country">Turkestan oriental</span>
+                            <img src="5-main/5-genocide/et.png" alt="Turkestan oriental" class="country-img">
+                        </div>
+                        <h4 class="body-title">Droits des Ouïghours</h4>
+                        <p class="body-text">
+                            Uyghur Times rapporte qu’un rapport d’Anti-Slavery International (novembre 2026) a conclu que le travail forcé dans les camps d’internement du Turkestan oriental constituait de l’esclavage, un crime contre l’humanité.
+                        </p>
+                        <a class="body-link" href="https://uyghurtimes.com/anti-slavery-report-enslavement-uyghur-region-crimes-against-humanity/" target="_blank">
+                            Source : Uyghur Times
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <h3 class="quote">« Depuis quand asservissez-vous les gens alors que leurs mères les ont mis au monde libres ? »</h3>
+        </section>
+
+    </main>
+
+<!-- =====3.(Footer)===== -->
+    <footer>
+        <div class="footer-container">
+            <a href="index.html" class="footer-logo-link">
+                <img src="6-footer/Logo.png" alt="M3D Studio Logo" id="footer-logo">
+            </a>
+
+            <ul class="footer-list">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="index-products-fr.html">Produits</a></li>
+                <li><a href="index-custom3D-fr.html">3D sur mesure</a></li>
+                <li><a href="index-about-fr.html">À propos</a></li>
+            </ul>
+
+            <div class="footer-contact">
+                <h3>Contactez-nous</h3>
+                <ul class="footer-list">
+                    <li><a dir="ltr" href="mailto:m3d.studio.dz@gmail.com">m3d.studio.dz@gmail.com</a></li>
+                    <li><a dir="ltr" href="tel:+213655840169">+213 655 84 01 69</a></li>
+                    <li><a dir="ltr" href="tel:+213781434175">+213 781 43 41 75</a></li>
+                    <li>
+                        <div id="SM">
+                            <a href="https://www.instagram.com/m3d.studio.dz/" aria-label="Instagram" target="_blank">
+                                <img src="6-footer/insta.png" alt="Instagram" class="footer-icon">
+                            </a>
+
+                            <a href="https://wa.me/213781434175" target="_blank" rel="noopener" aria-label="WhatsApp">
+                                <img src="6-footer/what.png" alt="WhatsApp" class="footer-icon">
+                            </a>
+
+                            <a href="https://t.me/m3dstudio_dz" target="_blank" rel="noopener" aria-label="Telegram">
+                                <img src="6-footer/tele.png" alt="Telegram" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="Facebook" target="_blank">
+                                <img src="6-footer/Fb.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="#" aria-label="TikTok" target="_blank">
+                                <img src="6-footer/tt.png" alt="" class="footer-icon">
+                            </a>
+
+                            <a href="https://www.youtube.com/@M3DStudio-dz" aria-label="YouTube" target="_blank">
+                                <img src="6-footer/yt.png" alt="YouTube" class="footer-icon">
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <hr>
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 <bdi>M3D Studio</bdi>. Tous droits réservés.</p>
+            <p>Conçu par : <bdi>Mohamed ABDELILLAH</bdi></p>
+        </div>
+    </footer>
+
+    <script src="js/NavMobile.js"></script>
+    <script src="js/Loading.js"></script>
+</body>
+</html>

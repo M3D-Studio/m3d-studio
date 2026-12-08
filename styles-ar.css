@@ -1,0 +1,12 @@
+body {
+    font-family: "Cairo", "Ubuntu", sans-serif;
+}
+#lang-selector {
+    direction: ltr;
+}
+.carousel_container {
+    direction: ltr;
+}
+.slider {
+    direction: rtl;
+}
